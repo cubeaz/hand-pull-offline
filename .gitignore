@@ -1,0 +1,14 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Local output
+*.zip
+*.log
+*.tmp
+coverage/
+dist/
