@@ -53,6 +53,30 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\server.ps1
 
 摄像头帧只在当前浏览器页面中处理，不会上传到服务器或第三方服务。
 
+## 说明与致谢
+
+本项目是对网络视觉效果的实时交互技术复现，视觉参考来源：
+
+- [Bilibili 原始参考视频](https://www.bilibili.com/video/BV14xJP66Ees/)
+
+项目使用 MediaPipe Hand Landmarker、HTML Canvas 和 JavaScript 重新实现，没有使用参考作品的源代码、After Effects 工程、原始视频、音频、人物画面或其他素材。
+
+本项目主要用于计算机视觉、实时图形渲染与人机交互技术的学习和交流，不代表原作者，也与原作者不存在隶属、合作或官方授权关系。参考作品的相关权利归其原权利人所有。
+
+项目由作者完成设计、调整与测试，并在 OpenAI Codex 的辅助下完成部分代码编写、调试、文档整理和性能优化。
+
+## Disclaimer
+
+This project is an independent real-time technical recreation inspired by the following visual reference:
+
+- [Original reference video on Bilibili](https://www.bilibili.com/video/BV14xJP66Ees/)
+
+It was reimplemented with MediaPipe Hand Landmarker, HTML Canvas, and JavaScript. It does not contain source code, After Effects project files, original footage, audio, character imagery, or other assets taken from the referenced work.
+
+This project is intended for learning and experimentation in computer vision, real-time graphics, and human-computer interaction. It is not affiliated with, endorsed by, or officially authorized by the original creator. Rights related to the referenced work remain with their respective owners.
+
+The project was designed, adjusted, and tested by its author, with assistance from OpenAI Codex for portions of coding, debugging, documentation, and performance optimization.
+
 ## 许可
 
 项目代码采用 [MIT License](LICENSE)。第三方组件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
